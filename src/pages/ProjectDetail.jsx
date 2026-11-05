@@ -38,6 +38,14 @@ export default function ProjectDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
   const { navigateWithTransition } = usePageTransition();
+
+  if (id?.toLowerCase() === "smartedlabs") {
+    return <Navigate to="/smartedlabs" replace />;
+  }
+  if (id?.toLowerCase() === "amata") {
+    return <Navigate to="/amata" replace />;
+  }
+
   const productIndex = PRODUCTS.findIndex((p) => p.id.toLowerCase() === id?.toLowerCase());
   const product = PRODUCTS[productIndex];
 
