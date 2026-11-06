@@ -1214,7 +1214,7 @@ export default function Amata() {
         
         <Fade delay={0.08}>
           <button
-            onClick={() => navigateWithTransition("/nourished")}
+            onClick={() => navigateWithTransition("/newsart24")}
             className="group w-full text-left outline-none">
             <div
               className="relative overflow-hidden rounded-sm transition-all duration-700 hover:border-white/20"
@@ -1224,8 +1224,8 @@ export default function Amata() {
               }}>
               <div className="relative overflow-hidden" style={{ aspectRatio: "21/9" }}>
                 <img
-                  src={nourishedThumbnail}
-                  alt="Nourished cover"
+                  src={newsart24Portal}
+                  alt="NewsART24 cover"
                   className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <div
@@ -1249,7 +1249,7 @@ export default function Amata() {
                   <p
                     className="text-[9px] tracking-[0.3em] uppercase mb-2 sm:mb-3"
                     style={{ color: "rgba(255,255,255,0.3)" }}>
-                    Food Delivery · QR Verification · Node.js
+                    Digital Journalism · Bilingual Kannada & English · Next.js 15
                   </p>
                   <h3
                     style={{
@@ -1260,7 +1260,7 @@ export default function Amata() {
                       textTransform: "uppercase",
                       color: CREAM,
                     }}>
-                    Nourished
+                    NewsART24
                   </h3>
                 </div>
                 <span
