@@ -2,6 +2,7 @@ import ElevateThumbnail from "../assets/thumbnails/elevate.png";
 import ZentraThumbnail from "../assets/zentraImages/room.png";
 import SmartEdLabsThumbnail from "../assets/thumbnails/Smartedlab_thumbnail.png";
 import AmataThumbnail from "../assets/thumbnails/Amata.png";
+import Newsart24Thumbnail from "../assets/thumbnails/Newsart24_thumbnail.jpg";
 import NourishedThumbnail from "../assets/thumbnails/Naurish_thumbnail.png";
 import PitcsThumbnail from "../assets/thumbnails/Pitcs_thumb.png";
 import TravelumThumbnail from "../assets/thumbnails/Travelum_thumbnail.png";
@@ -51,6 +52,25 @@ export const PRODUCTS = [
     ],
     accent: "#D97706",
     mockup: { src: AmataThumbnail },
+  },
+  {
+    id: "newsart24",
+    name: "NewsART24",
+    hook: "Enterprise Multilingual Digital Journalism & Editorial Platform.",
+    desc: "A production pnpm monorepo news publication serving real-time verified journalism in Kannada and English across 31 districts. Features a Next.js 15 SSR reader portal, newsroom TipTap CMS, canvas image cropper, programmatic ad engine, and automated Google 2026 SEO indexing.",
+    stack: [
+      "Next.js 15",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Redis",
+      "AWS S3",
+      "TipTap",
+      "Tailwind CSS",
+    ],
+    accent: "#EA580C",
+    mockup: { src: Newsart24Thumbnail },
   },
   {
     id: "nourished",

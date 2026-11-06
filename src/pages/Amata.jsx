@@ -13,7 +13,7 @@ import amataStorefrontMockup from "../assets/amata/amata_storefront.jpg";
 import amataPdpMockup from "../assets/amata/amata_pdp.jpg";
 import amataAdminMockup from "../assets/amata/amata_admin.jpg";
 import amataLogisticsMockup from "../assets/amata/amata_logistics.jpg";
-import nourishedThumbnail from "../assets/thumbnails/Naurish_thumbnail.png";
+import newsart24Portal from "../assets/newsart24/newsart24_portal.jpg";
 
 const CREAM = "#EAE4D5";
 const AMBER = "#D97706";

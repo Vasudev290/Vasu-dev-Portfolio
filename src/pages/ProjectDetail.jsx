@@ -45,6 +45,9 @@ export default function ProjectDetail() {
   if (id?.toLowerCase() === "amata") {
     return <Navigate to="/amata" replace />;
   }
+  if (id?.toLowerCase() === "newsart24") {
+    return <Navigate to="/newsart24" replace />;
+  }
 
   const productIndex = PRODUCTS.findIndex((p) => p.id.toLowerCase() === id?.toLowerCase());
   const product = PRODUCTS[productIndex];

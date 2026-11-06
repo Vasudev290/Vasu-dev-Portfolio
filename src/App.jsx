@@ -6,6 +6,7 @@ import Elevate from "./pages/Elevate";
 import Zentra from "./pages/Zentra";
 import SmartEdLabs from "./pages/SmartEdLabs";
 import Amata from "./pages/Amata";
+import NewsART24 from "./pages/NewsART24";
 import ProjectDetail from "./pages/ProjectDetail";
 import Cursor from "./components/Cursor";
 import { TransitionProvider } from "./components/PageTransition";
@@ -19,6 +20,7 @@ function App() {
           <Route path="/" element={<Landing />} />
           <Route path="/smartedlabs" element={<SmartEdLabs />} />
           <Route path="/amata" element={<Amata />} />
+          <Route path="/newsart24" element={<NewsART24 />} />
           <Route path="/elevate" element={<Elevate />} />
           <Route path="/zentra" element={<Zentra />} />
           <Route path="/:id" element={<ProjectDetail />} />
