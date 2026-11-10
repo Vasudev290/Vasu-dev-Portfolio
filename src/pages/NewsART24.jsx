@@ -5,9 +5,9 @@ import { usePageTransition } from "../components/PageTransition";
 
 // Assets
 import newsart24Portal from "../assets/newsart24/newsart24_portal.jpg";
-import newsart24Admin from "../assets/newsart24/newsart24_admin.jpg";
-import newsart24AdManagement from "../assets/newsart24/newsart24_ad_management.jpg";
-import newsart24Seo from "../assets/newsart24/newsart24_seo.jpg";
+import newsart24Admin from "../assets/newsart24/NewsART24 1.png";
+import newsart24AdManagement from "../assets/newsart24/NewsART24 2.png";
+import newsart24Seo from "../assets/newsart24/NewsART24 3.png";
 import smartEdLabsThumbnail from "../assets/thumbnails/Smartedlab_thumbnail.png";
 
 const CREAM = "#EAE4D5";
