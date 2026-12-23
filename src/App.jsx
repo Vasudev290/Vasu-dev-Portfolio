@@ -8,6 +8,7 @@ import SmartEdLabs from "./pages/SmartEdLabs";
 import Amata from "./pages/Amata";
 import NewsART24 from "./pages/NewsART24";
 import ProjectDetail from "./pages/ProjectDetail";
+import FitBharat from "./pages/FitBharat";
 import Cursor from "./components/Cursor";
 import { TransitionProvider } from "./components/PageTransition";
 
@@ -18,6 +19,7 @@ function App() {
       <TransitionProvider>
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/fitbharat" element={<FitBharat />} />
           <Route path="/smartedlabs" element={<SmartEdLabs />} />
           <Route path="/amata" element={<Amata />} />
           <Route path="/newsart24" element={<NewsART24 />} />

@@ -18,6 +18,26 @@ export const PINK = "#EC4899";
 export const CYAN = "#06B6D4";
 
 export const PRODUCTS = [
+    {
+    id: "fitbharat",
+    name: "FitBharat",
+    hook: "Indian-First Health, Nutrition & AI Fitness Ecosystem Live on Google Play.",
+    desc: "A production health and wellness ecosystem combining a 6-slot Indian meal planner, guided workouts, daily habit tracking (steps, water, sleep), an internal admin CMS, and a context-aware AI Health Coach with voice ask.",
+    stack: [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Next.js 15",
+      "Tailwind CSS v4",
+      "Firebase FCM",
+      "Brevo",
+    ],
+    accent: "#10B981", // Emerald green brand accent
+    badge: "LIVE ON GOOGLE PLAY",
+    mockup: { src: "/fitbharat_thumbnail.jpg" }, // Public folder reference
+    liveUrl: "https://play.google.com/store/apps/details?id=com.fitbharat.zikrabyte&hl=en_IN",
+  },
   {
     id: "smartedlabs",
     name: "SmartEdLabs",
